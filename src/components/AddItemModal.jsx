@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useForm } from "../../hooks/useForm";
+import { useForm } from "../utils/hooks/useForm";
 import ModalWithForm from "./ModalWithForm/ModalWithForm";
 
 const defaultValues = {
@@ -43,7 +43,7 @@ const AddItemModal = ({ isOpen, onAddItem, onCloseModal }) => {
     <ModalWithForm
       title="New garment"
       buttonText="Add garment"
-      activeModal={isOpen ? "add-garment" : ""}
+      isOpen={isOpen}
       onClose={onCloseModal}
       onSubmit={handleSubmit}
       isSubmitting={isSubmitting}
