@@ -13,6 +13,10 @@ import { getWeather, filterWeatherData } from "../utils/weatherApi";
 import { getItems, addItem, removeItem } from "../utils/api";
 import CurrentTemperatureUnitContext from "../contexts/currentTemperatureUnitContext";
 
+export function reverseWords(str) {
+  return str.split(/\s+/).filter(Boolean).reverse().join(" ");
+}
+
 function App() {
   const [weatherData, setWeatherData] = useState({
     type: "cold",

@@ -1,0 +1,23 @@
+$kind: http-request
+name: https://jsonplaceholder.typicode.com/posts
+description: ""
+url: https://jsonplaceholder.typicode.com/posts
+method: POST
+body:
+  type: json
+  content: "POST https://jsonplaceholder.typicode.com/posts\r
+
+    \r
+
+    Content-Type: application/json\r
+
+    \r
+
+    {\r
+
+    \  \"title\": \"Hello, World!\",\r
+
+    \  \"userId\": 42\r
+
+    }"
+order: 1000
